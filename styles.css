@@ -188,3 +188,6 @@ footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: s
   pre { padding: 16px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* Red is reserved for research takeaways; black bold supplies supporting detail. */
+main strong.research-highlight { color: #b43b32; font-weight: 700; }
